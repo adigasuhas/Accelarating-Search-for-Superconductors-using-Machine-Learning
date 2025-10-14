@@ -40,7 +40,24 @@ This repository contains code used for my project: *Accelerating Search for Supe
   ```
 **(OR)**
 
-- Follow the instructions in `Training model with Quantum Structure Diagram based descriptors` at the end of this README.
+## Training model with Quantum Structure Diagram based descriptors
+
+- In order to reproduce the results in the manuscript, `trainer` function is written using python and can be found in the folder `Training`. A bash script `Trainer.sh` is wriiten to conveniently execute training with minimal commands.
+
+    If the script does not have execute permissions, you can grant them using the following command (skip if already granted):
+
+    ```bash
+    cd Accelerating-Search-for-Superconductors-using-Machine-Learning
+    chmod +700 Trainer.sh
+    ./Trainer.sh
+    ```
+
+- Note:
+    - `--save` - Saves joblib file for trained classification and regression model in the directory named `Machine_Learning_Models`
+    - `--model30` - Trains random forest regression model with 30 QSD insprired descriptors introduced in the manuscript.
+    - `--model5` - Trains random forest regression model with 5 key features obtained from SHAP analyisis
+
+- The detailed source code used for training Machine learning model can be found in `Training/Trainer.py`
 
 ## Preparing the Input File
 
@@ -48,6 +65,7 @@ This repository contains code used for my project: *Accelerating Search for Supe
 
   ```bash
   cd Accelerating-Search-for-Superconductors-using-Machine-Learning/Temp_Predictor/
+  ```
 
 - Open the file named `Material_prediction.csv`.
 - The following columns can be handled as described:
@@ -93,24 +111,6 @@ This repository contains code used for my project: *Accelerating Search for Supe
   - `Predicted_class`
   - `Predicted_Temp_critical_30_Features`
   - `Predicted_Temp_critical_5_Features`
-
-## Training model with Quantum Structure Diagram based descriptors
-
-- In order to reproduce the results in the manuscript, `trainer` function is written using python and can be found in the folder `Training`. A bash script `Trainer.sh` is wriiten to conveniently execute training with minimal commands.  
-
-    If the script does not have execute permissions, you can grant them using the following command (skip if already granted):
-
-    ```bash
-    chmod +700 Trainer.sh
-    ./Trainer.sh
-    ```
-
-- Note: 
-    - `--save` - Saves joblib file for trained classification and regression model in the directory named `Machine_Learning_Models`
-    - `--model30` - Trains random forest regression model with 30 QSD insprired descriptors introduced in the manuscript.
-    - `--model5` - Trains random forest regression model with 5 key features obtained from SHAP analyisis
-
-- The detailed source code used for training Machine learning model can be found in `Training/Trainer.py`
 
 ## References
 
