@@ -91,6 +91,23 @@ This repository contains code used for my project: *Accelerating Search for Supe
   - `Predicted_Temp_critical_30_Features`
   - `Predicted_Temp_critical_5_Features`
 
+## Training model with Quantum Structure Diagram based descriptors
+
+- In order to reproduce the results in the manuscript, `trainer` function is written using python and can be found in the folder `Training`. A bash script `Trainer.sh` is wriiten to conveniently execute training with minimal commands.  
+
+    If the script does not have execute permissions, you can grant them using the following command (skip if already granted):
+
+    ```bash
+    chmod +700 Predict.sh
+    ./Predict.sh
+    ```
+- Note: 
+    - `--save` - Saves joblib file for trained classification and regression model in the directory named `Machine_Learning_Models`
+    - `--model30 - Trains random forest regression model with 30 QSD insprired descriptors introduced in the manuscript.
+    - `--model5` - Trains random forest regression model with 5 key features obtained from SHAP analyssi
+
+- The detailed source code used for training Machine learning model can be found in `Training/Trainer.py`
+
 ## References
 
 This work has been made possible due to the insights and datasets provided by the following sources, which have served as key inspirations:
