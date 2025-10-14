@@ -42,13 +42,12 @@ This repository contains code used for my project: *Accelerating Search for Supe
 
 - Follow the instructions in `Training model with Quantum Structure Diagram based descriptors` at the end of this README.
 
+## Preparing the Input File
 
 - Navigate to the code directory where the Tc prediction scripts are located:
 
   ```bash
   cd Accelerating-Search-for-Superconductors-using-Machine-Learning/Temp_Predictor/
-  ```
-## Preparing the Input File
 
 - Open the file named `Material_prediction.csv`.
 - The following columns can be handled as described:
