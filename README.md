@@ -31,6 +31,10 @@ This repository contains code used for my project: *Accelerating Search for Supe
 
 - Download the trained models from Google Drive: [Click Here](https://drive.google.com/drive/folders/18K2BYny9yomTUyySdaZeJ_XK9qTRr3u4?usp=drive_link)
 
+*(OR)*
+
+- Follow the instructions in `Training model with Quantum Structure Diagram based descriptors` at the end of this README.
+
 - Ensure to rename the unzipped folder as `Machine_Learning_Models`.
 
 - Move the `Machine_Learning_Models` folder to the cloned repository:
@@ -98,15 +102,16 @@ This repository contains code used for my project: *Accelerating Search for Supe
     If the script does not have execute permissions, you can grant them using the following command (skip if already granted):
 
     ```bash
-    chmod +700 Predict.sh
-    ./Predict.sh
+    chmod +700 Trainer.sh
+    ./Trainer.sh
     ```
+
 - Note: 
     - `--save` - Saves joblib file for trained classification and regression model in the directory named `Machine_Learning_Models`
     - `--model30` - Trains random forest regression model with 30 QSD insprired descriptors introduced in the manuscript.
-    - `--model5` - Trains random forest regression model with 5 key features obtained from SHAP analyssi
+    - `--model5` - Trains random forest regression model with 5 key features obtained from SHAP analyisis
 
-- The detailed source code used for training Machine learning model can be found in `Training/Trainer.py
+- The detailed source code used for training Machine learning model can be found in `Training/Trainer.py`
 
 ## References
 
