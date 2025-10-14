@@ -91,6 +91,7 @@ If the script does not have execute permission, grant it and run it as follows:
     cd Temp_Predictor
     python3 Compound_Matcher.py
 
+```
     <div align="center">
         <img src="/Other_Files/Comp_match_warning.png" width="450">
     </div>
