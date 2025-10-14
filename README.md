@@ -42,10 +42,11 @@ This repository contains code used for my project: *Accelerating Search for Supe
 
 ## Training model with Quantum Structure Diagram based descriptors
 
-- In order to reproduce the results in the manuscript, `trainer` function is written using python and can be found in the folder `Training`. A bash script `Trainer.sh` is wriiten to conveniently execute training with minimal commands.
+To reproduce the results reported in the manuscript, use the `trainer` function provided in the `Training` folder.
 
-    If the script does not have execute permissions, you can grant them using the following command (skip if already granted):
+A convenient bash wrapper script `Trainer.sh` is also included to execute training with minimal commands.
 
+If the script does not have execute permission, grant it and run it as follows:
     ```bash
     cd Accelerating-Search-for-Superconductors-using-Machine-Learning
     chmod +700 Trainer.sh
@@ -53,11 +54,13 @@ This repository contains code used for my project: *Accelerating Search for Supe
     ```
 
 - Note:
-    - `--save` - Saves joblib file for trained classification and regression model in the directory named `Machine_Learning_Models`
-    - `--model30` - Trains random forest regression model with 30 QSD insprired descriptors introduced in the manuscript.
-    - `--model5` - Trains random forest regression model with 5 key features obtained from SHAP analyisis
+    - `--save` - Saves the trained classification and regression models as joblib files in the `Machine_Learning_Models` directory
+    - `--model30` - Trains a random forest regression model using 30 QSD-inspired descriptors introduced in the manuscript.
+    - `--model5` - Trains a random forest regression model using 5 key features identified through SHAP analysis. 
 
-- The detailed source code used for training Machine learning model can be found in `Training/Trainer.py`
+- The full training source code can be found in `Training/Trainer.py`
+
+**Note:** If you retrain the models yourself, minor numerical variations in predictions may occur. This happens because the dataset is randomly split into training and test sets each time, slightly changing the fitted parameters, even though all hyperparameters remain same. 
 
 ## Preparing the Input File
 
