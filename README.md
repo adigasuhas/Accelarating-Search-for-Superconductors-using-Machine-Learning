@@ -38,7 +38,7 @@ This repository contains code used for my project: *Accelerating Search for Supe
 
   ```bash
   mv Machine_Learning_Models Accelerating-Search-for-Superconductors-using-Machine-Learning/
-  ```
+  
 **(OR)**
 
 ## Training model with Quantum Structure Diagram based descriptors
@@ -53,7 +53,6 @@ If the script does not have execute permission, grant it and run it as follows:
     cd Accelerating-Search-for-Superconductors-using-Machine-Learning
     chmod +700 Trainer.sh
     ./Trainer.sh
-    ```
 
 - **Command Line Options:**
     - `--save` - Saves the trained classification and regression models as joblib files in the `Machine_Learning_Models` directory
@@ -70,7 +69,6 @@ If the script does not have execute permission, grant it and run it as follows:
 
   ```bash
   cd Accelerating-Search-for-Superconductors-using-Machine-Learning/Temp_Predictor/
-  ```
 
 - Open the file named `Material_prediction.csv`.
 - The following columns can be handled as described:
@@ -92,7 +90,7 @@ If the script does not have execute permission, grant it and run it as follows:
     ```bash
     cd Temp_Predictor
     python3 Compound_Matcher.py
-    ```
+
     <div align="center">
         <img src="/Other_Files/Comp_match_warning.png" width="450">
     </div>
@@ -107,7 +105,7 @@ If the script does not have execute permission, grant it and run it as follows:
     ```bash
     chmod +700 Predict.sh
     ./Predict.sh
-    ```
+
 
 - Upon successful execution, a `Material_prediction_results.csv` file will be generated inside the `Temp_Predictor` folder. This file will contain the following columns:
   - `Material-ID`
