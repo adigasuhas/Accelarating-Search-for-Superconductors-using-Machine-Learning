@@ -28,6 +28,7 @@ This repository contains code used for my project: *Accelerating Search for Supe
   ```bash
   git clone https://github.com/adigasuhas/Accelerating-Search-for-Superconductors-using-Machine-Learning.git
   ```
+## Using pre-trained model
 
 - Download the trained models from Google Drive: [Click Here](https://drive.google.com/drive/folders/18K2BYny9yomTUyySdaZeJ_XK9qTRr3u4?usp=drive_link)
 
@@ -47,24 +48,25 @@ To reproduce the results reported in the manuscript, use the `trainer` function 
 A convenient bash wrapper script `Trainer.sh` is also included to execute training with minimal commands.
 
 If the script does not have execute permission, grant it and run it as follows:
+    
     ```bash
     cd Accelerating-Search-for-Superconductors-using-Machine-Learning
     chmod +700 Trainer.sh
     ./Trainer.sh
     ```
 
-- Note:
+- **Command Line Options:**
     - `--save` - Saves the trained classification and regression models as joblib files in the `Machine_Learning_Models` directory
-    - `--model30` - Trains a random forest regression model using 30 QSD-inspired descriptors introduced in the manuscript.
+    - `--model30` - Trains a random forest regression model using 30 QSD-inspired descriptors used in the manuscript.
     - `--model5` - Trains a random forest regression model using 5 key features identified through SHAP analysis. 
 
 - The full training source code can be found in `Training/Trainer.py`
 
-**Note:** If you retrain the models yourself, minor numerical variations in predictions may occur. This happens because the dataset is randomly split into training and test sets each time, slightly changing the fitted parameters, even though all hyperparameters remain same. 
+**Note:** If you retrain the models yourself, a minor numerical variations in predictions may occur. This happens because the dataset is randomly split into training and test sets each time, slightly changing the fitted parameters, even though all hyperparameters remain same. 
 
 ## Preparing the Input File
 
-- Navigate to the code directory where the Tc prediction scripts are located:
+- Navigate to the code directory where the $T_c$ prediction scripts are located:
 
   ```bash
   cd Accelerating-Search-for-Superconductors-using-Machine-Learning/Temp_Predictor/
