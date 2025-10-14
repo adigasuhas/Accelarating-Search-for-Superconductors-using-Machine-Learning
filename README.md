@@ -103,10 +103,10 @@ This repository contains code used for my project: *Accelerating Search for Supe
     ```
 - Note: 
     - `--save` - Saves joblib file for trained classification and regression model in the directory named `Machine_Learning_Models`
-    - `--model30 - Trains random forest regression model with 30 QSD insprired descriptors introduced in the manuscript.
+    - `--model30` - Trains random forest regression model with 30 QSD insprired descriptors introduced in the manuscript.
     - `--model5` - Trains random forest regression model with 5 key features obtained from SHAP analyssi
 
-- The detailed source code used for training Machine learning model can be found in `Training/Trainer.py`
+- The detailed source code used for training Machine learning model can be found in `Training/Trainer.py
 
 ## References
 
