@@ -31,10 +31,6 @@ This repository contains code used for my project: *Accelerating Search for Supe
 
 - Download the trained models from Google Drive: [Click Here](https://drive.google.com/drive/folders/18K2BYny9yomTUyySdaZeJ_XK9qTRr3u4?usp=drive_link)
 
-*(OR)*
-
-- Follow the instructions in `Training model with Quantum Structure Diagram based descriptors` at the end of this README.
-
 - Ensure to rename the unzipped folder as `Machine_Learning_Models`.
 
 - Move the `Machine_Learning_Models` folder to the cloned repository:
@@ -42,6 +38,10 @@ This repository contains code used for my project: *Accelerating Search for Supe
   ```bash
   mv Machine_Learning_Models Accelerating-Search-for-Superconductors-using-Machine-Learning/
   ```
+**(OR)**
+
+- Follow the instructions in `Training model with Quantum Structure Diagram based descriptors` at the end of this README.
+
 
 - Navigate to the code directory where the Tc prediction scripts are located:
 
