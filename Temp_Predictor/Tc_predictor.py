@@ -13,9 +13,12 @@ import pandas as pd
 import joblib
 import seaborn as sns 
 import matplotlib.pyplot as plt 
+import warnings
+
+warnings.filterwarnings("ignore")
 
 # Loading the CSV File
-data_predict = pd.read_csv('../Descriptor_Generator/Material_prediction_desc.csv')
+data_predict = pd.read_csv('../Temp_Predictor/Material_prediction_desc.csv')
 
 # Loading the trained ML Models 
 

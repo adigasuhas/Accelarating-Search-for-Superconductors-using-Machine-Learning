@@ -12,12 +12,41 @@ Description: This python code generates descriptors and features used for our ma
 
 import pandas as pd 
 import re 
+import argparse
+from pathlib import Path
 import numpy as np
 from qsd_params import valency, electronegativity, orbital_radius, unpaired_electron_no
 
 # Loading the 'SuperCon-MTG' database along or user can provided CSV filesfor descriptor generation outside the database. 
 
-data = pd.read_csv('../Temp_Predictor/Material_prediction.csv')
+path = None
+
+# Added argument parser for command-line interface
+def main():
+    global path
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--trainer', action = 'store_true')
+    parser.add_argument('--new_comp', action = 'store_true')
+    args = parser.parse_args()
+
+    path_train = Path('../SuperCon-MTG/SuperCon_MTG.csv')
+    path_new_comp = Path('../Temp_Predictor/Material_prediction.csv')
+
+    if args.trainer:
+        path = path_train
+
+    elif args.new_comp:
+        path = path_new_comp
+
+    else:
+        raise ValueError('Use either --trainer or --new_comp')
+
+
+if __name__ == "__main__":
+    main()
+
+
+data = pd.read_csv(path)
 
 print(
     "\033[1;36m"
@@ -427,4 +456,11 @@ data_reduced = data[['Material-ID', 'Chemical_Formula', 'Temp_critical']]
 # Exporting the generated features and descriptors as CSV
 features = pd.concat([data_reduced, stat_features, qsd_features], axis=1)
 
-features.to_csv('Material_prediction_desc.csv', index=False)
+if str(path) == '../SuperCon-MTG/SuperCon_MTG.csv':
+    features.to_csv('../SuperCon-MTG/SuperCon_MTG_desc.csv', index=False)
+
+elif str(path) == '../Temp_Predictor/Material_prediction.csv':
+    features.to_csv('../Temp_Predictor/Material_prediction_desc.csv', index=False)
+
+
+
