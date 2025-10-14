@@ -48,11 +48,12 @@ To reproduce the results reported in the manuscript, use the `trainer` function 
 A convenient bash wrapper script `Trainer.sh` is also included to execute training with minimal commands.
 
 If the script does not have execute permission, grant it and run it as follows:
-    
-    ```bash
-    cd Accelerating-Search-for-Superconductors-using-Machine-Learning
-    chmod +700 Trainer.sh
-    ./Trainer.sh
+
+```bash
+cd Accelerating-Search-for-Superconductors-using-Machine-Learning
+chmod +700 Trainer.sh
+./Trainer.sh
+```
 
 - **Command Line Options:**
     - `--save` - Saves the trained classification and regression models as joblib files in the `Machine_Learning_Models` directory
@@ -87,14 +88,14 @@ If the script does not have execute permission, grant it and run it as follows:
 
 - After entering the `Chemical_Formula` into `Material_prediction.csv`, you can check if the compound is present in the `SuperCon-MTG` dataset by running the following command. A warning will be displayed, and if the compound is found, its corresponding material ID and critical temperature will be shown.
 
-    ```bash
-    cd Temp_Predictor
-    python3 Compound_Matcher.py
-
+```bash
+cd Temp_Predictor
+python3 Compound_Matcher.py
 ```
-    <div align="center">
-        <img src="/Other_Files/Comp_match_warning.png" width="450">
-    </div>
+
+<div align="center">
+<img src="/Other_Files/Comp_match_warning.png" width="450">
+</div>
 
 
 ## Generating Descriptors and Critical Temperature Prediction
