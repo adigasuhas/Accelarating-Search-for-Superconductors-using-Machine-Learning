@@ -28,7 +28,7 @@ This repository contains code used for my project: *Accelerating Search for Supe
   ```bash
   git clone https://github.com/adigasuhas/Accelerating-Search-for-Superconductors-using-Machine-Learning.git
   ```
-## Using pre-trained model
+## Using pre-trained models
 
 - Download the trained models from Google Drive: [Click Here](https://drive.google.com/drive/folders/18K2BYny9yomTUyySdaZeJ_XK9qTRr3u4?usp=drive_link)
 
