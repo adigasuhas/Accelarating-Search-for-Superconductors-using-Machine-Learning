@@ -136,13 +136,17 @@ This work has been made possible due to the insights and datasets provided by th
 ## Our Work
 If you'd like to cite our work. 
 ```
-@misc{Adiga2025,
-      title={Accelerating the Search for Superconductors Using Machine Learning}, 
-      author={Suhas Adiga and Umesh V. Waghmare},
-      year={2025},
-      eprint={2505.11964},
-      archivePrefix={arXiv},
-      primaryClass={cond-mat.supr-con},
-      url={https://arxiv.org/abs/2505.11964}, 
+@article{Adiga2026,
+  title = {Accelerating the search for superconductors using machine learning},
+  volume = {263},
+  ISSN = {0927-0256},
+  url = {http://dx.doi.org/10.1016/j.commatsci.2025.114453},
+  DOI = {10.1016/j.commatsci.2025.114453},
+  journal = {Computational Materials Science},
+  publisher = {Elsevier BV},
+  author = {Adiga,  Suhas and Waghmare,  Umesh V.},
+  year = {2026},
+  month = feb,
+  pages = {114453}
 }
 ```
